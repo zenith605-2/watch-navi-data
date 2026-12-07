@@ -7,3 +7,8 @@
 - 생성: tesla-webnav/tools/foot_tiles.py (OSM south-korea-latest.osm.pbf)
 
 지도 데이터 © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)
+
+## races.json — 국내 대회 일정 (앱 "대회" 탭)
+
+- 생성: watch-navi/docs/races.py (이번 달부터 12개월, 매주 갱신)
+- 출처: 마라톤온라인 대회일정 (http://www.roadrun.co.kr/schedule/) — 날짜·종목·장소·접수기간·홈페이지 같은 사실만, 소개 글은 옮기지 않음
